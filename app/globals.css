@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scroll-ease-in {
+    animation: scrollEaseIn 0.5s ease-in forwards;
+  }
+
+  @keyframes scrollEaseIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@layer base {
+  :root {
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+
+    /* Uniswap-inspired Web3 Color System */
+    --background: 15 23% 4%;
+    --foreground: 0 0% 98%;
+    --card: 15 20% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 15 20% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 280 100% 60%;
+    --primary-foreground: 0 0% 3.9%;
+    --secondary: 320 100% 50%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 35%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 320 100% 55%;
+    --accent-foreground: 0 0% 3.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 15 15% 20%;
+    --input: 15 20% 15%;
+    --ring: 280 100% 60%;
+    --chart-1: 280 100% 60%;
+    --chart-2: 320 100% 50%;
+    --chart-3: 40 100% 50%;
+    --chart-4: 75 100% 50%;
+    --chart-5: 240 100% 55%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 15 23% 4%;
+    --foreground: 0 0% 98%;
+    --card: 15 20% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 15 20% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 280 100% 60%;
+    --primary-foreground: 0 0% 3.9%;
+    --secondary: 320 100% 50%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 35%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 320 100% 55%;
+    --accent-foreground: 0 0% 3.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 15 15% 20%;
+    --input: 15 20% 15%;
+    --ring: 280 100% 60%;
+    --chart-1: 280 100% 60%;
+    --chart-2: 320 100% 50%;
+    --chart-3: 40 100% 50%;
+    --chart-4: 75 100% 50%;
+    --chart-5: 240 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
